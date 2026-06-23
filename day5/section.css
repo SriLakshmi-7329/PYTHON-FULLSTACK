@@ -1,0 +1,21 @@
+body {
+  background-color: red;
+}
+div.section1 {
+  background-color: blue;
+  color: blanchedalmond;
+}
+div.section2 {
+  background-color: yellow;
+  color: pink;
+}
+.section1 h1 {
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+.section2 > h2 {
+  text-align: center;
+  background-color: brown;
+  color: aqua;
+}
